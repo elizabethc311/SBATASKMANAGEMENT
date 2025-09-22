@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Task Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Task Manager App</h1>
+
+<div>
+<input id="taskName" placeholder="Task Name">
+<input id="taskCategory" placeholder="Category">
+<input type="date" id="taskDeadline">
+<select id="taskStatus">
+<option>In Progress</option>
+<option>Completed</option>
+</select>
+<button id="addTaskBtn">Add Task</button>
+</div>
+
+<div>
+<select id="statusFilter">
+<option>All</option>
+<option>In Progress</option>
+<option>Completed</option>
+<option>Overdue</option>
+</select>
+<input id="categoryFilter" placeholder="Category filter">
+<button id="filterBtn">Filter</button>
+</div>
+
+<table border="1">
+<thead>
+<tr>
+<th>Task</th>
+<th>Category</th>
+<th>Deadline</th>
+<th>Status</th>
+<th>Change</th>
+</tr>
+</thead>
+<tbody id="taskList"></tbody>
+</table>
+
+<script src="app.js"></script>
+</body>
+</html>
